@@ -16,7 +16,7 @@ It works with NVDA, JAWS and other Windows screen readers, and falls back to Win
 
 1. Close Eliza if it's running.
 2. Download **ElizaAccessInstaller.exe** from the [latest release](https://github.com/shaysters/Eliza-Access/releases/latest).
-3. Run it. It finds your Steam copy of Eliza by itself. If it can't, use the Browse button next to the game folder and choose the folder that contains `Eliza.exe`.
+3. Run it. It finds Eliza by itself, from Steam, the itch app, Epic, GOG, the Xbox app or another store, and also if you unpacked it in your Downloads, Desktop or Documents folder or in a folder called Games. If it can't, use the Browse button next to the game folder and choose the folder that contains `Eliza.exe`.
 4. Choose **Install**.
 5. Start Eliza from Steam as usual. The mod starts speaking at the title menu.
 
