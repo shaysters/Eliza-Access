@@ -77,7 +77,14 @@ Notes:
 
 ## Settings
 
-Press **F5**, or **Back** (View) on a controller, anywhere in the game. Use Up and Down to move. Enter, Space or A turns a setting on or off, or opens a group. Escape or B goes back, and closes the menu from the top level. F5 or Back also closes it. Changes are saved immediately.
+Press **F5**, or **Back** (View) on a controller, anywhere in the game to open the settings.
+
+- Up and Down: move.
+- Enter, Space, or A on a controller: turn a setting on or off, or open a group.
+- Escape, or B on a controller: go back. From the top level, this closes the menu.
+- F5, or Back on a controller: close the menu.
+
+Changes are saved immediately.
 
 - **Read voiced dialogue aloud** (off by default): also read the lines that have voice acting, including what Evelyn says after you pick a reply. Turn this on if you use braille, or if you're playing in a language other than English.
 - **Announce available updates at launch** (on by default): when a newer version of the mod is out, say so on the title screen.
