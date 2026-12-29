@@ -111,6 +111,10 @@ This project was developed by [Shaysters](https://github.com/shaysters) with ass
 
 Eliza is made by Zachtronics. This mod isn't affiliated with or endorsed by Zachtronics.
 
+Speech is provided by [Prism](https://github.com/ethindp/prism) by Ethin Probst, under the MPL-2.0 license. Its license files are in the `prism_licenses` folder.
+
+The mod is under the [MIT license](https://github.com/shaysters/Eliza-Access/blob/main/LICENSE): you may use, change and share it, as long as the copyright notice and the license stay with it. Parts made by other people, such as Prism, keep their own licenses.
+
 ## For developers
 
 Build instructions and how the mod works are in [DEVELOPING.md](https://github.com/shaysters/Eliza-Access/blob/main/DEVELOPING.md).
